@@ -24,9 +24,6 @@ local function close_all()
   if not vim.v.servername:find("^/tmp/nvimsocket") or not switch_window() then
     -- Quit vim
     vim.cmd("q")
-  else
-    -- Return to dashboard otherwise
-    Snacks.dashboard()
   end
 end
 
